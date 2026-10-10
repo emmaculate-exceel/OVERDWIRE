@@ -1,0 +1,12 @@
+- This one is quite interesting .
+- But first i analyzed the file using the strings command
+- then went further into actually using the command with the -h flag to better understand how the binary is used .
+- seeing how the binary works i realized it requires certain privilledge in order for it to work just as expected .
+
+that's just how i arrived to the solution by using the binary in this way
+
+<binary> -v <user=wanna_be_user> <command <command arg> >
+
+bandit20 -v bandit19=bandit20 cut /etc/bandit_pass/bandit20
+
+password=4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
