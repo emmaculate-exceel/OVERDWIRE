@@ -1,0 +1,8 @@
+This one is a bit though but everything balls down to logic
+
+the binary is there for you to use all you have to do is copy the password for the current level
+create a listening socket with a port of choice
+ensure you enable the verbose mode to get more information
+also make sure it runs in the background
+
+password = bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
