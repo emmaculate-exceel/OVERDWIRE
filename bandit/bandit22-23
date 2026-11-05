@@ -1,0 +1,11 @@
+Bandit 22 requires some techniques
+
+from the etc directory locate the cronjob
+then read the script
+understand what the script is meant to do
+then generate the hash
+use the hash as the file name in the temp directory
+
+cat /tmp/<hash>
+
+password = gKXDTAXnIz3OBxiPjRZ2uqutUlPZrBsw
