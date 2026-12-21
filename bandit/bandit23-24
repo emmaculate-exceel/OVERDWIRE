@@ -1,0 +1,12 @@
+Finally i spent a lot of time and with the help of a youtube video i was able to break through 
+
+The password was acquired by creating my own folder inside the /tmp directory 
+Then i gave a 777 permission to the directory and the name.sh script that was created inside the folder 
+then i made the folder executeable 
+wrote this line of script inside the file 
+------
+#!/bin/bash
+
+cat /path/to/execution > /path/to/my/tmpFolder/pass.txt
+----
+and like this i was able to get this password=hVQMk3lJNsmQ7VF3ubyrNNBom7BOgVXv
