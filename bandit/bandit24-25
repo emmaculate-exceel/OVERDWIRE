@@ -1,0 +1,10 @@
+For this level the password this level is quite tricky .
+
+All you have to do is use the brute force method in achieving the end goal
+Using brute force doesn't always require already made tools like
+hyrda , hashcat and john the ripper
+
+understanding how to write codes and data structures could go a long way too .
+so i wrote a loop that would run from 0000 all the way down to 9999
+
+the loop will keep on running until one of the the code matches with the right one and the boom you get your password for the next level which is = SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P
