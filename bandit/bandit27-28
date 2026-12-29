@@ -1,0 +1,5 @@
+I learnt something amazing from this CTF even for the fact that i've been using git for a very long time this is where i came to realise a github repo can be hosted not only on github but on any remote host machine which is was i discovered in this one
+
+using the command git clone ssh://bandit27-git@bandit.labs.overthewire.org:2220/home/bandit27-git/repo
+
+i was able to clone the repo from a remote host machine and found the password inside the readme file = y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ
