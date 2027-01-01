@@ -1,13 +1,6 @@
-This CTF is amazing honestly
+From bandit25 you'll get access to where bandit26 lies then we'll fix it
+we'll get the password using a setuid using the binary file located in the default path
 
-you'll have to understand what the script does before you can tweak the situation
+./bin cat /etct/bandit_pass/bandit27
 
-so in this phase we'll be taking the command in the script to our advantage
-and whenever a i minimized it pauses the screen which is what we'll take advantage of then intercept the process
-after which we'll use some of the more flags expecially the editor part of it
-
-we'll use the esc key then type :set shell? to check the shell that is being used which is where the issues lies all we now have to do i change the shell with the below command
-
-:set shell=/usr/bin/bash or /bin/bash then hit the enter key
-
-this is immediately take you straight into the terminal prompt you can then look into the the /etc/bandit_pass/bandit26 for the password= jHdv2ELQhT22BkprMNDjybZDAkw1zeBJ
+password= STJLJBRRphMxKB392CT4iOr5CbzPU9ER
